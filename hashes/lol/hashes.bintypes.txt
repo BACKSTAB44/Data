@@ -2376,6 +2376,7 @@ af5a8fff PregameChatViewController
 5b82a425 PreloadCharacterWithSkinID
 2f483ea6 PreloadCharacters
 a66424c6 PresetAnimatorCheat
+e7ee4f28 PresetChromaData
 09b5d357 PresetEnvironmentArtCheat
 ad106e67 ProductOfSubPartsCalculationPart
 4057a24f ProgressBarDisplayData
