@@ -10162,6 +10162,7 @@ fc926160 vScrolling
 12804f14 verticalAlignment
 018bb815 verticalFacing
 f54aa658 verticalOffset
+0dd131c7 vfxSkinSizeOverride
 73f9c3e6 victoryBannerSound
 d25da809 victoryMusicID
 4eb9a495 videoAssets
