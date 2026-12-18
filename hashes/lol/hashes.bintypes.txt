@@ -3802,6 +3802,7 @@ ba945ee1 VfxShapeBox
 12ab94a6 VfxShapeCylinder
 5bbcc553 VfxShapeInstance
 4f4e2ed7 VfxShapeLegacy
+ee39916f VfxShapePointDoNotUse
 3dbe415d VfxShapeSphere
 31fd952a VfxShapeVolume
 ee3bf0b0 VfxSimpleEmitterDefinitionData
