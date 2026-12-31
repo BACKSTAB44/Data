@@ -395067,6 +395067,7 @@ ef3cac6a Spell1C_Dash
 c7c4b1ad Spell1C_ToWalk_0
 018db136 Spell1C_ToWalk_90
 0378ef49 Spell1Damage
+0fb24234 Spell1Dummy
 2d405295 Spell1Forward
 9a3b84d9 Spell1Left
 19c8b8b6 Spell1Long
